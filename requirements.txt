@@ -1,0 +1,7 @@
+Telethon
+requests
+qrcode[pil]
+gTTS
+yt-dlp
+
+
