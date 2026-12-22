@@ -5061,7 +5061,7 @@ async def main():
 
     try: 
         # ⭐ start engine
-        await bot.start(bot token = Bot_token)
+        await bot.start(bot_token = Bot_token)
 
         me = await bot.get_me()
 
