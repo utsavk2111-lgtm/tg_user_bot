@@ -44,7 +44,7 @@ os.makedirs(TEMP_PATH, exist_ok=True)
 # ────────────────────────────────────────────────
 API_ID = 32761030
 API_HASH = "db7dd37ab2ce5e9fe410dee385ea7eae"
-bot = "9034484120:AAFmcyCR_Rhd10r6VVXzyoi5zMO3ZBNnI-U"
+
 OWNER_ID =7803812690
 SESSION = "mansuri_userbot"
 
@@ -5059,7 +5059,7 @@ async def dispatcher(event):
 # ────────────────────────────────────────────────
 async def main():
 
-    try: bot="9034484120:AAFmcyCR_Rhd10r6VVXzyoi5zMO3ZBNnI-U"
+    try: 
         # ⭐ start engine
         await bot.start()
 
